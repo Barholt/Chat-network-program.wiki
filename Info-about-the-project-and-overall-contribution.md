@@ -1,6 +1,7 @@
 The miniproject has been divided up into the group as follows:
 
 
+
 Client contributors: Casper & Dimitar have divided their work 50/50
 
 Server contributors: Nicolaj, Lasse & Stephanie have divided their work 33/33/33
